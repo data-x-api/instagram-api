@@ -2,13 +2,13 @@
 
 **Instagram API · Instagram profile · Instagram posts and reels · Instagram comments**
 
-这个仓库是 [DataXAPI](https://dataxapi.com/zh/?ref=gh-instagram-api) 的Instagram接口说明和能直接跑的脚本：14 个接口，一把 Key，按次付费，$0.0011 起，**出错不收费**。不用登录平台账号，不用 Cookie，不开浏览器。
+这个仓库是 [DataXAPI](https://dataxapi.com/zh/?ref=gh-instagram-api) 的Instagram接口说明和能直接跑的脚本：18 个接口，一把 Key，按次付费，$0.0011 起，**出错不收费**。不用登录平台账号，不用 Cookie，不开浏览器。
 
 [免费拿 Key：试用最多 333 次，不用绑卡](https://dataxapi.com/zh/signin/?button=gh-instagram-api) · [全部接口文档](https://dataxapi.com/zh/apis/?ref=gh-instagram-api) · [接进 AI（MCP）](#接进-aimcp) · [English](#english)
 
 最低充 $10，余额不过期；支持支付宝、微信支付和银行卡。
 
-## 全部 14 个接口
+## 全部 18 个接口
 
 ### 评论
 
@@ -42,12 +42,21 @@
 | [Instagram 用户被标记的帖子](https://dataxapi.com/zh/apis/instagram/users/tagged_posts/list/?ref=gh-instagram-api) | 按账号名取一页别人发的、标记（@ 圈出）了这个 Instagram 账号的帖子，即主页上“被标记”一栏：文案、发帖人、点赞评论数、Reels 的播放数和时长、发布时间、话题标签。一页约 20 条，可往后翻。 | $0.003 一次 | `instagram.users.tagged_posts.list` |
 | [Instagram 用户快拍](https://dataxapi.com/zh/apis/instagram/users/stories/list/?ref=gh-instagram-api) | 按账号名取一个 Instagram 账号现在挂着的全部快拍（Stories），一次给全：发布时间、图片、视频地址和时长。快拍 24 小时后消失，没有文案和互动数。 | $0.004 一次 | `instagram.users.stories.list` |
 | [Instagram 相似账号](https://dataxapi.com/zh/apis/instagram/users/related/?ref=gh-instagram-api) | 按账号名取 Instagram 推荐的相似账号，一次约 50 个，不翻页：账号名、显示名、头像、是否认证、是否私密。 | $0.003 一次 | `instagram.users.related` |
+| [Instagram 粉丝列表](https://dataxapi.com/zh/apis/instagram/users/followers/list/?ref=gh-instagram-api) | 按账号名取关注这个 Instagram 账号的一部分账号，一次约 50 个，不翻页，取不到全部粉丝：账号名、显示名、头像、是否认证、是否私密。给哪些粉丝由 Instagram 决定。 | $0.003 一次 | `instagram.users.followers.list` |
+| [Instagram 关注列表](https://dataxapi.com/zh/apis/instagram/users/following/list/?ref=gh-instagram-api) | 按账号名取这个 Instagram 账号关注的账号，一次给出，不翻页（实测关注 91 个的给全了 91 个，另一个给了 196 个）：账号名、显示名、头像、是否认证、是否私密。 | $0.003 一次 | `instagram.users.following.list` |
 
 ### reels
 
 | 接口 | 拿到什么 | 价格 | 编号 |
 |---|---|---|---|
 | [Instagram Reels 搜索](https://dataxapi.com/zh/apis/instagram/reels/search/?ref=gh-instagram-api) | 按关键词搜 Instagram Reels 短视频，一次约 10 条，不翻页：文案、点赞数、评论数、发布时间、时长、封面、话题标签和作者账号名。 | $0.002 一次 | `instagram.reels.search` |
+
+### locations
+
+| 接口 | 拿到什么 | 价格 | 编号 |
+|---|---|---|---|
+| [Instagram 地点详情](https://dataxapi.com/zh/apis/instagram/locations/get/?ref=gh-instagram-api) | 按地点编号或地点页链接取一个 Instagram 地点（地点页，汇集了标记在这里的帖子）：名称、类别、经纬度、标记在这里的帖子数。 | $0.002 一次 | `instagram.locations.get` |
+| [Instagram 地点下的帖子](https://dataxapi.com/zh/apis/instagram/locations/posts/list/?ref=gh-instagram-api) | 按地点编号或地点页链接取一页标记在这个 Instagram 地点的帖子，可按热门或最新排：文案、发帖人、点赞评论数、发布时间、图片、Reels 视频地址、话题标签、帖子标记的具体地点。最新排一页约 60 条，热门约 25 条，可往后翻。 | $0.002 一次 | `instagram.locations.posts.list` |
 
 ## 真实返回长什么样
 
@@ -162,4 +171,4 @@ No platform account, cookie or QR login. Paid per call from $0.0011; errors are 
 
 MIT
 
-<sub>接口和价格取自 DataXAPI 的目录 81e768470ceac4fe、价格版本 59；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-instagram-api) 为准。</sub>
+<sub>接口和价格取自 DataXAPI 的目录 19eb75f301ff1b75、价格版本 62；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-instagram-api) 为准。</sub>
