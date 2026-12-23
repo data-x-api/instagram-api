@@ -2,13 +2,13 @@
 
 **Instagram API · Instagram profile · Instagram posts and reels · Instagram comments**
 
-这个仓库是 [DataXAPI](https://dataxapi.com/zh/?ref=gh-instagram-api) 的Instagram接口说明和能直接跑的脚本：18 个接口，一把 Key，按次付费，$0.0011 起，**出错不收费**。不用登录平台账号，不用 Cookie，不开浏览器。
+这个仓库是 [DataXAPI](https://dataxapi.com/zh/?ref=gh-instagram-api) 的Instagram接口说明和能直接跑的脚本：21 个接口，一把 Key，按次付费，$0.0011 起，**出错不收费**。不用登录平台账号，不用 Cookie，不开浏览器。
 
 [免费拿 Key：试用最多 333 次，不用绑卡](https://dataxapi.com/zh/signin/?button=gh-instagram-api) · [全部接口文档](https://dataxapi.com/zh/apis/?ref=gh-instagram-api) · [接进 AI（MCP）](#接进-aimcp) · [English](#english)
 
 最低充 $10，余额不过期；支持支付宝、微信支付和银行卡。
 
-## 全部 18 个接口
+## 全部 21 个接口
 
 ### 评论
 
@@ -21,6 +21,7 @@
 | 接口 | 拿到什么 | 价格 | 编号 |
 |---|---|---|---|
 | [Instagram 话题帖子](https://dataxapi.com/zh/apis/instagram/hashtags/posts/list/?ref=gh-instagram-api) | 按话题名取一页带这个话题的最新 Instagram 帖子，每页约 33 条：文案、作者编号、点赞评论数、发布时间、图片。 | $0.002 一次 | `instagram.hashtags.posts.list` |
+| [Instagram 话题帖子搜索（按时间）](https://dataxapi.com/zh/apis/instagram/hashtags/search/?ref=gh-instagram-api) | 按话题搜 Instagram 帖子和 Reels，可只看最近一天、一周、一月或一年：文案、作者、点赞和评论数。 | $0.0025 一次 | `instagram.hashtags.search` |
 
 ### 内容
 
@@ -44,6 +45,8 @@
 | [Instagram 相似账号](https://dataxapi.com/zh/apis/instagram/users/related/?ref=gh-instagram-api) | 按账号名取 Instagram 推荐的相似账号，一次约 50 个，不翻页：账号名、显示名、头像、是否认证、是否私密。 | $0.003 一次 | `instagram.users.related` |
 | [Instagram 粉丝列表](https://dataxapi.com/zh/apis/instagram/users/followers/list/?ref=gh-instagram-api) | 按账号名取关注这个 Instagram 账号的一部分账号，一次约 50 个，不翻页，取不到全部粉丝：账号名、显示名、头像、是否认证、是否私密。给哪些粉丝由 Instagram 决定。 | $0.003 一次 | `instagram.users.followers.list` |
 | [Instagram 关注列表](https://dataxapi.com/zh/apis/instagram/users/following/list/?ref=gh-instagram-api) | 按账号名取这个 Instagram 账号关注的账号，一次给出，不翻页（实测关注 91 个的给全了 91 个，另一个给了 196 个）：账号名、显示名、头像、是否认证、是否私密。 | $0.003 一次 | `instagram.users.following.list` |
+| [Instagram 账号注册时间和改名次数](https://dataxapi.com/zh/apis/instagram/users/history/get/?ref=gh-instagram-api) | 用用户名查 Instagram 账号是哪年哪月注册的、所在国家，以及改过几次名。 | $0.0015 一次 | `instagram.users.history.get` |
+| [Instagram 批量账号资料](https://dataxapi.com/zh/apis/instagram/users/batch/get/?ref=gh-instagram-api) | 一次查最多 20 个账号，逐个标明结果。只按成功的不同账号收费，有单次最低价。部分资料可能沿用两小时内的记录。 | 每条 $0.00115，一次最多 $0.023 | `instagram.users.batch.get` |
 
 ### reels
 
@@ -171,4 +174,4 @@ No platform account, cookie or QR login. Paid per call from $0.0011; errors are 
 
 MIT
 
-<sub>接口和价格取自 DataXAPI 的目录 ade5a521af1ab953、价格版本 118；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-instagram-api) 为准。</sub>
+<sub>接口和价格取自 DataXAPI 的目录 973ccc0e2a65106f、价格版本 120；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-instagram-api) 为准。</sub>
