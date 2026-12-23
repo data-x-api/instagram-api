@@ -166,12 +166,134 @@ Cursor、Cherry Studio、WorkBuddy 等支持远程 MCP 的客户端：
 
 ## English
 
-Instagram API: profiles, posts and reels, comments and hashtags, through one key, paid per call.
+The Instagram API from DataXAPI reads public Instagram profiles, their posts, reels and followers, the comments under a post, and posts by hashtag or location as JSON. There are 21 endpoints from $0.0011 a call, and you need no Instagram account or Meta app. Errors are not charged.
 
-No platform account, cookie or QR login. Paid per call from $0.0011; errors are not charged. Free trial: up to 333 calls, no card. [Get a key](https://dataxapi.com/signin/?button=gh-instagram-api) · [All endpoints](https://dataxapi.com/apis/?ref=gh-instagram-api) · MCP: `https://api.dataxapi.com/mcp`.
+[Get a key](https://dataxapi.com/signin/?button=gh-instagram-api) (free trial of up to 333 calls, no card) · [All endpoints](https://dataxapi.com/apis/?ref=gh-instagram-api) · [Prices](https://dataxapi.com/prices.json?ref=gh-instagram-api)
+
+### All 21 endpoints
+
+#### Posts
+
+| Endpoint | What you get | Price | ID |
+|---|---|---|---|
+| [Instagram post comments](https://dataxapi.com/apis/instagram/posts/comments/list/?ref=gh-instagram-api) | Get a page of comments on an Instagram post or reel by shortcode or link, about 15 a page, newest first: text, commenter, likes, time posted. | $0.002 a call | `instagram.posts.comments.list` |
+| [Instagram post detail](https://dataxapi.com/apis/instagram/posts/get/?ref=gh-instagram-api) | Get one Instagram post or reel by shortcode or link: caption, author, like, comment and play counts, and image and video addresses. | $0.002 a call | `instagram.posts.get` |
+| [Instagram video transcript](https://dataxapi.com/apis/instagram/posts/transcript/get/?ref=gh-instagram-api) | Get what is said in an Instagram reel or video post by shortcode or link, as one text; videos up to two minutes long. | $0.002 a call | `instagram.posts.transcript.get` |
+| [Instagram post likers](https://dataxapi.com/apis/instagram/posts/likers/list/?ref=gh-instagram-api) | Get the accounts that liked an Instagram post, by shortcode or link, up to about 2,000 in one answer and no further pages: handle, name, avatar, verification, whether it is private. | $0.002 a call | `instagram.posts.likers.list` |
+| [Instagram video and photo downloader](https://dataxapi.com/apis/instagram/posts/media/get/?ref=gh-instagram-api) | Give an Instagram post or reel by shortcode or link and get the address of every file it has: the video and its still, or each picture and video of a carousel, numbered in order, with width, height and when each address expires; once they have, another call gives new ones. | $0.002 a call | `instagram.posts.media.get` |
+
+#### Accounts
+
+| Endpoint | What you get | Price | ID |
+|---|---|---|---|
+| [Instagram user profile](https://dataxapi.com/apis/instagram/users/get/?ref=gh-instagram-api) | Get an Instagram user's profile by handle: name, bio, follower and following counts, verification, whether it is private, and the website and links the profile gives. | $0.0011 a call | `instagram.users.get` |
+| [Instagram user posts](https://dataxapi.com/apis/instagram/users/posts/list/?ref=gh-instagram-api) | Get a page of what an Instagram user posted, by handle, 12 a page, or its reels only: caption, like, comment and play counts, time posted, image and video addresses, and the other authors of a collab post. | $0.002 a call | `instagram.users.posts.list` |
+| [Instagram user search](https://dataxapi.com/apis/instagram/users/search/?ref=gh-instagram-api) | Search Instagram accounts by keyword, about 50 in one answer and no further pages: handle, name, avatar, verification, whether it is private. | $0.004 a call | `instagram.users.search` |
+| [Instagram tagged posts](https://dataxapi.com/apis/instagram/users/tagged_posts/list/?ref=gh-instagram-api) | Get a page of the posts others published that tag an Instagram account, its profile's Tagged tab, by handle: caption, poster, likes and comments, a reel's plays and length, time posted, hashtags. About 20 a page, with more pages behind a cursor. | $0.003 a call | `instagram.users.tagged_posts.list` |
+| [Instagram user stories](https://dataxapi.com/apis/instagram/users/stories/list/?ref=gh-instagram-api) | Get every story an Instagram account has up now, by handle, in one answer: time posted, picture, video address and length. Stories go after 24 hours and carry no caption or counts. | $0.004 a call | `instagram.users.stories.list` |
+| [Instagram similar accounts](https://dataxapi.com/apis/instagram/users/related/?ref=gh-instagram-api) | Get the accounts Instagram suggests as similar to one account, by handle, about 50 in one answer and no further pages: handle, name, avatar, verification, whether it is private. | $0.003 a call | `instagram.users.related` |
+| [Instagram followers](https://dataxapi.com/apis/instagram/users/followers/list/?ref=gh-instagram-api) | Get some of the accounts that follow an Instagram account, by handle, about 50 in one answer and no further pages, never the whole list: handle, name, avatar, verification, whether it is private. Which followers come is Instagram's choice. | $0.003 a call | `instagram.users.followers.list` |
+| [Instagram following](https://dataxapi.com/apis/instagram/users/following/list/?ref=gh-instagram-api) | Get the accounts an Instagram account follows, by handle, as many as one answer holds and no further pages (recorded: all 91 of an account following 91, and 196 for another): handle, name, avatar, verification, whether it is private. | $0.003 a call | `instagram.users.following.list` |
+| [Instagram account history](https://dataxapi.com/apis/instagram/users/history/get/?ref=gh-instagram-api) | Check when an Instagram account was created, its country and how many times it changed its username. | $0.0015 a call | `instagram.users.history.get` |
+| [Instagram profiles in bulk](https://dataxapi.com/apis/instagram/users/batch/get/?ref=gh-instagram-api) | Look up up to 20 profiles with an outcome per input. Pay per distinct profile delivered, subject to a minimum. Some profiles may be up to two hours old. | $0.00115 an item, at most $0.023 a call | `instagram.users.batch.get` |
+
+#### Comments
+
+| Endpoint | What you get | Price | ID |
+|---|---|---|---|
+| [Instagram comment replies](https://dataxapi.com/apis/instagram/comments/replies/list/?ref=gh-instagram-api) | Get a page of the replies to an Instagram comment, by the comment's ID and its post's shortcode: text, replier, time posted. | $0.002 a call | `instagram.comments.replies.list` |
+
+#### Reels
+
+| Endpoint | What you get | Price | ID |
+|---|---|---|---|
+| [Instagram reels search](https://dataxapi.com/apis/instagram/reels/search/?ref=gh-instagram-api) | Search Instagram reels by keyword, about ten in one answer and no further pages: caption, likes, comments, time posted, length, still, hashtags and the author's handle. | $0.002 a call | `instagram.reels.search` |
+
+#### Hashtags
+
+| Endpoint | What you get | Price | ID |
+|---|---|---|---|
+| [Instagram hashtag posts](https://dataxapi.com/apis/instagram/hashtags/posts/list/?ref=gh-instagram-api) | Get a page of the newest Instagram posts under a hashtag, by its name, about 33 a page: caption, author's ID, like and comment counts, time posted, image. | $0.002 a call | `instagram.hashtags.posts.list` |
+| [Instagram hashtag posts by date](https://dataxapi.com/apis/instagram/hashtags/search/?ref=gh-instagram-api) | Search Instagram posts and Reels under a hashtag from the last day, week, month or year: caption, author, likes and comments. | $0.0025 a call | `instagram.hashtags.search` |
+
+#### Locations
+
+| Endpoint | What you get | Price | ID |
+|---|---|---|---|
+| [Instagram location](https://dataxapi.com/apis/instagram/locations/get/?ref=gh-instagram-api) | Get an Instagram location, the page that gathers the posts tagged at a place, by its ID or the page's link: name, kind of place, latitude and longitude, number of posts tagged there. | $0.002 a call | `instagram.locations.get` |
+| [Instagram location posts](https://dataxapi.com/apis/instagram/locations/posts/list/?ref=gh-instagram-api) | Get a page of the posts tagged at an Instagram location, by its ID or the page's link, top or newest first: caption, poster, likes and comments, time posted, picture, a reel's video address, hashtags, and the place each post is tagged at. About 60 a page newest first and about 25 top, with more pages behind a cursor. | $0.002 a call | `instagram.locations.posts.list` |
+
+### Quick start
+
+[Create a key](https://dataxapi.com/signin/?button=gh-instagram-api), then:
+
+```bash
+export DATAXAPI_API_KEY=dx_...
+curl -G "https://api.dataxapi.com/v1/instagram/users/posts/list" \
+  -H "Authorization: Bearer $DATAXAPI_API_KEY" \
+  --data-urlencode 'username=nasa'
+```
+
+The same call in Python:
+
+```python
+# pip install dataxapi
+from dataxapi import DataXAPI
+
+dx = DataXAPI()  # reads DATAXAPI_API_KEY
+result = dx.instagram.users.posts.list(username="nasa")
+print(result["data"])
+```
+
+Every endpoint answers in one shape: a list in `data.items` or one object in `data.item`, the next page in `page.next_cursor`, what the call cost in `meta.billing.amount`. A field the platform does not give is `null` and named in `meta.unavailable`.
+
+### Use it in Claude, Cursor or ChatGPT (MCP)
+
+Claude Code:
+
+```bash
+claude mcp add --transport http --scope user dataxapi https://api.dataxapi.com/mcp --header "Authorization: Bearer $DATAXAPI_API_KEY"
+```
+
+Cursor, in `~/.cursor/mcp.json`:
+
+```json
+{
+  "mcpServers": {
+    "dataxapi": {
+      "url": "https://api.dataxapi.com/mcp",
+      "headers": {
+        "Authorization": "Bearer dx_..."
+      }
+    }
+  }
+}
+```
+
+ChatGPT and Claude on the web or desktop: add a custom connector with the address `https://api.dataxapi.com/mcp` and sign in to DataXAPI when asked. No key to paste.
+
+Then ask in plain words, for example: "List the last 24 posts of @nasa on Instagram with likes and comments, most liked first." Your AI can look up endpoints and prices free before it spends anything.
+
+### Questions
+
+**Do I need an Instagram account or a Meta app?**
+
+No. One DataXAPI key is all you need. You sign up with an email address or a Google account.
+
+**Am I charged when a call fails?**
+
+No, errors are not charged. `meta.billing.amount` in each answer is what that call cost, in US dollars.
+
+**How do I get the next page?**
+
+Where an answer has a `page.next_cursor`, send it back as `cursor` with the same parameters. Each page is a call of its own.
+
+**How is this different from the Instagram Graph API?**
+
+Meta's API is for your own professional account. For others, [Business Discovery](https://developers.facebook.com/docs/instagram-platform/instagram-api-with-facebook-login/business-discovery) looks up a professional account's counts but not the comments themselves, and [hashtag search](https://developers.facebook.com/docs/instagram-platform/instagram-api-with-facebook-login/hashtag-search) takes App Review and allows 30 hashtags in 7 days. DataXAPI reads public personal accounts too.
 
 ## License
 
 MIT
 
-<sub>接口和价格取自 DataXAPI 的目录 2fc4129fe827083f、价格版本 121；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-instagram-api) 为准。</sub>
+<sub>接口和价格取自 DataXAPI 的目录 903644e396e7436a、价格版本 131；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-instagram-api) 为准。</sub>
