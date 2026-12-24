@@ -20,7 +20,7 @@
 
 | 接口 | 拿到什么 | 价格 | 编号 |
 |---|---|---|---|
-| [Instagram 话题帖子](https://dataxapi.com/zh/apis/instagram/hashtags/posts/list/?ref=gh-instagram-api) | 按话题名取一页带这个话题的最新 Instagram 帖子，每页约 33 条：文案、作者编号、点赞评论数、发布时间、图片。 | $0.002 一次 | `instagram.hashtags.posts.list` |
+| [Instagram 话题帖子](https://dataxapi.com/zh/apis/instagram/hashtags/posts/list/?ref=gh-instagram-api) | 按话题名取一页带这个话题的 Instagram 帖子，每页约 15 条，新帖和较早的热帖都有：文案、作者编号、点赞评论数、发布时间、图片。 | $0.002 一次 | `instagram.hashtags.posts.list` |
 | [Instagram 话题帖子搜索（按时间）](https://dataxapi.com/zh/apis/instagram/hashtags/search/?ref=gh-instagram-api) | 按话题搜 Instagram 帖子和 Reels，可只看最近一天、一周、一月或一年：文案、作者、点赞和评论数。 | $0.0025 一次 | `instagram.hashtags.search` |
 
 ### 内容
@@ -213,7 +213,7 @@ The Instagram API from DataXAPI reads public Instagram profiles, their posts, re
 
 | Endpoint | What you get | Price | ID |
 |---|---|---|---|
-| [Instagram hashtag posts](https://dataxapi.com/apis/instagram/hashtags/posts/list/?ref=gh-instagram-api) | Get a page of the newest Instagram posts under a hashtag, by its name, about 33 a page: caption, author's ID, like and comment counts, time posted, image. | $0.002 a call | `instagram.hashtags.posts.list` |
+| [Instagram hashtag posts](https://dataxapi.com/apis/instagram/hashtags/posts/list/?ref=gh-instagram-api) | Get a page of the Instagram posts under a hashtag, by its name, about 15 a page, new posts and earlier popular ones together: caption, author's ID, like and comment counts, time posted, image. | $0.002 a call | `instagram.hashtags.posts.list` |
 | [Instagram hashtag posts by date](https://dataxapi.com/apis/instagram/hashtags/search/?ref=gh-instagram-api) | Search Instagram posts and Reels under a hashtag from the last day, week, month or year: caption, author, likes and comments. | $0.0025 a call | `instagram.hashtags.search` |
 
 #### Locations
@@ -296,4 +296,4 @@ Meta's API is for your own professional account. For others, [Business Discovery
 
 MIT
 
-<sub>接口和价格取自 DataXAPI 的目录 903644e396e7436a、价格版本 131；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-instagram-api) 为准。</sub>
+<sub>接口和价格取自 DataXAPI 的目录 3e91a9267e4d952f、价格版本 133；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-instagram-api) 为准。</sub>
