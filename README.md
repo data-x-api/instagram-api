@@ -130,25 +130,25 @@ Meta's API is for your own professional account. For others, [Business Discovery
 
 ### How do I collect Instagram data? The official API, the Meta Content Library, scrapers and data APIs
 
-5 ways, depending on whose data you want and how much: your own professional account (business or creator) through Instagram's own API; academic research through the Meta Content Library, on application; for other people's public posts, comments, profiles and reels, look at a few dozen by hand, and for many, or on a schedule, write a scraper or use a data API. With DataXAPI a page of 12 of an account's posts is $0.002 and a page of about 15 comments $0.002, with no Instagram account of yours.
+5 ways, depending on whose data you want and how much: your own professional account (business or creator) through Instagram's own API; academic research through the Meta Content Library, on application; for other people's public posts, comments, profiles and reels, look at a few dozen by hand, and for many, or on a schedule, write a scraper or use a data API. With DataXAPI a page of 12 of an account's posts is $0.002 and a page of about 15 comments $0.002, with no Instagram account of yours. The $0.1 trial credit is spent at each endpoint’s price. Failed calls are free.
 
 The whole answer: https://dataxapi.com/answers/how-to-collect-instagram-data/?ref=gh-instagram-api
 
 ### Instagram API pricing in 2026: is Meta's own API free, and what 1,000 posts, comments and profiles cost elsewhere
 
-Meta gives no price for Instagram's own API, but it reads other accounts within 200 calls an hour per user of the app: Business Discovery for professional accounts, counts only, and hashtag search for 30 hashtags in 7 days, after App Review. With DataXAPI 1,000 of an account's posts come to about $0.168, 1,000 comments about $0.134 and 1,000 profiles $1.1, with no Meta app and no subscription. The other services' public prices run from about €0.60 to $2.7 for 1,000 posts and from $1.3 to $6.67 for 1,000 profiles, by plan and by whether an allowance is used in full (each read on its pricing page on 2026-12-04).
+Meta gives no price for Instagram's own API, but it reads other accounts within 200 calls an hour per user of the app: Business Discovery for professional accounts, counts only, and hashtag search for 30 hashtags in 7 days, after App Review. With DataXAPI 1,000 of an account's posts come to about $0.168, 1,000 comments about $0.134 and 1,000 profiles $1.1, with no Meta app and no subscription. The other services' public prices run from about €0.60 to $2.7 for 1,000 posts and from $1.3 to $6.67 for 1,000 profiles, by plan and by whether an allowance is used in full (each read on its pricing page on 2026-12-04). The $0.1 trial credit is spent at each endpoint’s price. Failed calls are free.
 
 The whole answer: https://dataxapi.com/answers/instagram-api-pricing-per-1000-posts-comments-profiles/?ref=gh-instagram-api
 
 ### How to monitor competitors on TikTok, Instagram, YouTube and X every day
 
-About $1.8 a month for five accounts on each of the four: put their handles in a text file and run the open-source tool social-media-monitor once a day. It tells you who posted something new and which post is growing fast, from what to what, and sends the report to Slack or Discord. The data is read through DataXAPI, so you need no account or developer app on any of the platforms.
+About $1.8 a month for five accounts on each of the four: put their handles in a text file and run the open-source tool social-media-monitor once a day. It tells you who posted something new and which post is growing fast, from what to what, and sends the report to Slack or Discord. The data is read through DataXAPI, so you need no account or developer app on any of the platforms. The $0.1 trial credit is spent at each endpoint’s price. Failed calls are free.
 
 The whole answer: https://dataxapi.com/answers/monitor-competitors-tiktok-instagram-youtube-x/?ref=gh-instagram-api
 
 ### What country is a TikTok or Instagram account from?
 
-DataXAPI looks it up by username: TikTok gives the region code the account is registered under for $0.0025, and Instagram gives the month it joined, its country and how many times it changed its name for $0.0015. It is a check to run before you pay a creator.
+DataXAPI looks it up by username: TikTok gives the region code the account is registered under for $0.0025, and Instagram gives the month it joined, its country and how many times it changed its name for $0.0015. It is a check to run before you pay a creator. The $0.1 trial credit is spent at each endpoint’s price. Failed calls are free.
 
 The whole answer: https://dataxapi.com/answers/tiktok-instagram-account-country-and-age/?ref=gh-instagram-api
 
@@ -171,4 +171,4 @@ Where an answer has a `page.next_cursor`, send it back as `cursor` with the same
 
 MIT
 
-<sub>Endpoints and prices from the DataXAPI catalog 2ab257e9aaf88344, price book 161; [dataxapi.com/apis](https://dataxapi.com/apis/?ref=gh-instagram-api) has the current ones.</sub>
+<sub>Endpoints and prices from the DataXAPI catalog bcc5f20474afd972, price book 169; [dataxapi.com/apis](https://dataxapi.com/apis/?ref=gh-instagram-api) has the current ones.</sub>

@@ -119,19 +119,19 @@ Cursor、Cherry Studio、WorkBuddy 等支持远程 MCP 的客户端：
 
 ### Instagram 数据怎么采集？官方 API、Meta 内容库、爬虫、数据接口怎么选
 
-5 种办法，看你要谁的数据、要多少：自己的专业账号（商家或创作者）用 Instagram 官方 API；做学术研究可以申请 Meta 内容库；别人的公开帖子、评论、用户和 Reels，几十条以内手动看，量大、要定期取，就自己写爬虫或用数据接口。用 DataXAPI，一个账号的帖子一页 12 条 $0.002，一页约 15 条评论 $0.002，不用你的 Instagram 账号。
+5 种办法，看你要谁的数据、要多少：自己的专业账号（商家或创作者）用 Instagram 官方 API；做学术研究可以申请 Meta 内容库；别人的公开帖子、评论、用户和 Reels，几十条以内手动看，量大、要定期取，就自己写爬虫或用数据接口。用 DataXAPI，一个账号的帖子一页 12 条 $0.002，一页约 15 条评论 $0.002，不用你的 Instagram 账号。试用金 $0.1，按所选接口单价扣费，失败不收费。
 
 完整说明：https://dataxapi.com/zh/answers/how-to-collect-instagram-data/?ref=gh-instagram-api
 
 ### Instagram API 多少钱：官方接口收不收费，每 1,000 条帖子、评论、账号资料逐家对比
 
-Meta 的文档没给 Instagram 官方接口标价，但读别人的账号每个应用用户每小时最多 200 次：Business Discovery 只查专业账号、只给数字，话题搜索 7 天内最多 30 个话题、要过审核。用 DataXAPI，一个账号的 1,000 条帖子约 $0.168，1,000 条评论约 $0.134，1,000 个账号资料 $1.1，不用 Meta 应用，也不用订阅。其他几家公开的价格，每 1,000 条帖子约 €0.60 到 $2.7，每 1,000 个账号资料 $1.3 到 $6.67，看套餐和额度用不用得满（2026-12-04 读取各家价格页）。
+Meta 的文档没给 Instagram 官方接口标价，但读别人的账号每个应用用户每小时最多 200 次：Business Discovery 只查专业账号、只给数字，话题搜索 7 天内最多 30 个话题、要过审核。用 DataXAPI，一个账号的 1,000 条帖子约 $0.168，1,000 条评论约 $0.134，1,000 个账号资料 $1.1，不用 Meta 应用，也不用订阅。其他几家公开的价格，每 1,000 条帖子约 €0.60 到 $2.7，每 1,000 个账号资料 $1.3 到 $6.67，看套餐和额度用不用得满（2026-12-04 读取各家价格页）。试用金 $0.1，按所选接口单价扣费，失败不收费。
 
 完整说明：https://dataxapi.com/zh/answers/instagram-api-pricing-per-1000-posts-comments-profiles/?ref=gh-instagram-api
 
 ### 怎么查一个 TikTok、Instagram 账号是哪国的、哪年注册的
 
-用 DataXAPI 传用户名就能查：TikTok 返回账号登记的地区代码，每次 $0.0025；Instagram 返回注册年月、所在国家和改过几次名，每次 $0.0015。适合合作前核对达人、筛掉买来的号。
+用 DataXAPI 传用户名就能查：TikTok 返回账号登记的地区代码，每次 $0.0025；Instagram 返回注册年月、所在国家和改过几次名，每次 $0.0015。适合合作前核对达人、筛掉买来的号。试用金 $0.1，按所选接口单价扣费，失败不收费。
 
 完整说明：https://dataxapi.com/zh/answers/tiktok-instagram-account-country-and-age/?ref=gh-instagram-api
 
@@ -162,4 +162,4 @@ Meta 的文档没给 Instagram 官方接口标价，但读别人的账号每个�
 
 MIT
 
-<sub>接口和价格取自 DataXAPI 的目录 2ab257e9aaf88344、价格版本 161；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-instagram-api) 为准。</sub>
+<sub>接口和价格取自 DataXAPI 的目录 bcc5f20474afd972、价格版本 169；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-instagram-api) 为准。</sub>
