@@ -17,6 +17,15 @@ The Instagram API from DataXAPI reads public Instagram profiles, their posts, re
 | Posts of a hashtag | [`instagram.hashtags.posts.list`](https://dataxapi.com/apis/instagram/hashtags/posts/list/?ref=gh-instagram-api) | $0.002 a call |  |
 | What is said in a reel | [`instagram.posts.transcript.get`](https://dataxapi.com/apis/instagram/posts/transcript/get/?ref=gh-instagram-api) | $0.002 a call |  |
 
+## No code: export free on the site
+
+Open the page, paste a link and save the CSV. **No sign-up**, free, with a daily limit:
+
+- [Instagram comment export](https://dataxapi.com/tools/instagram-comment-export/?ref=gh-instagram-api): the first 100
+- [Instagram profile viewer](https://dataxapi.com/tools/instagram-profile-viewer/?ref=gh-instagram-api): the latest 36
+
+To export while you browse, use the [browser extension](https://dataxapi.com/tools/browser-extension/?ref=gh-instagram-api): one click saves comments, posts and search results to Excel, pay per use past the free part.
+
 ## Quick start
 
 [Create a key](https://dataxapi.com/signin/?button=gh-instagram-api), put it in `DATAXAPI_API_KEY`, then:
@@ -171,4 +180,4 @@ Where an answer has a `page.next_cursor`, send it back as `cursor` with the same
 
 MIT
 
-<sub>Endpoints and prices from the DataXAPI catalog 974cce55a7e1570e, price book 184; [dataxapi.com/apis](https://dataxapi.com/apis/?ref=gh-instagram-api) has the current ones.</sub>
+<sub>Endpoints and prices from the DataXAPI catalog a9552af8358abaeb, price book 186; [dataxapi.com/apis](https://dataxapi.com/apis/?ref=gh-instagram-api) has the current ones.</sub>
