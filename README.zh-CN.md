@@ -4,7 +4,7 @@
 
 不用注册 Meta 应用，也不用 Instagram 账号。用代码或 AI 取任意公开账号的资料、帖子和 Reels，导出评论，按话题和地点取帖子。21 个接口，一把 [DataXAPI](https://dataxapi.com/zh/?ref=gh-instagram-api) Key 都能调，按次付费，$0.0011 起，**出错不收费**。不用登录平台账号，不用 Cookie，不开浏览器。
 
-[免费拿 Key：注册送 $0.10 试用，在这里最多 90 次，不用绑卡](https://dataxapi.com/zh/signin/?button=gh-instagram-api) · [全部接口文档](https://dataxapi.com/zh/apis/?ref=gh-instagram-api) · [接进 AI（MCP）](#接进-aimcp)。最低充 $10，余额不过期；支持支付宝、微信支付和银行卡。
+[免费拿 Key：注册送 $0.10 试用，在这里最多 90 次，不用绑卡](https://dataxapi.com/zh/signin/?button=gh-instagram-api) · [全部接口文档](https://dataxapi.com/zh/apis/?ref=gh-instagram-api) · [一条命令接进 AI](#让-ai-直接用一条命令接好)。最低充 $10，余额不过期；支持支付宝、微信支付和银行卡。
 
 ## 能用来做什么
 
@@ -16,6 +16,20 @@
 | 按关键词搜 Reels | [`instagram.reels.search`](https://dataxapi.com/zh/apis/instagram/reels/search/?ref=gh-instagram-api) | $0.002 一次 |  |
 | 取一个话题下的帖子 | [`instagram.hashtags.posts.list`](https://dataxapi.com/zh/apis/instagram/hashtags/posts/list/?ref=gh-instagram-api) | $0.002 一次 |  |
 | 取视频的字幕 | [`instagram.posts.transcript.get`](https://dataxapi.com/zh/apis/instagram/posts/transcript/get/?ref=gh-instagram-api) | $0.002 一次 |  |
+
+## 让 AI 直接用：一条命令接好
+
+WorkBuddy、Claude Code、Codex、Cursor 都能这样接。[先注册](https://dataxapi.com/zh/signin/?button=gh-instagram-api)（免费试用，不用绑卡），电脑装好 Node.js 20 以上，把要接的客户端打开过一次再退出，然后在终端运行：
+
+```bash
+npx -y dataxapi@latest connect
+```
+
+核对浏览器里的验证码，点同意就接好了，不用复制 Key。它先备份原来的配置，只加 DataXAPI 这一项；想撤销，末尾加 `--undo`。重开客户端，直接说：
+
+> 取 @nasa 最近 24 条帖子，按点赞从多到少排，再读第一条的评论
+
+查接口和价格免费，可以让它先报价再取。别的客户端看[手动配置](#接进-aimcp)。
 
 ## 不写代码：网页上先免费导出
 
@@ -100,7 +114,7 @@ print(result["meta"]["billing"]["amount"])
 
 ## 接进 AI（MCP）
 
-Claude Code：
+一条命令接好的办法在[上面](#让-ai-直接用一条命令接好)。要自己配，先拿 Key。Claude Code：
 
 ```bash
 claude mcp add --transport http --scope user dataxapi https://api.dataxapi.com/mcp --header "Authorization: Bearer $DATAXAPI_API_KEY"
@@ -170,4 +184,4 @@ Meta 的文档没给 Instagram 官方接口标价，但读别人的账号每个�
 
 MIT
 
-<sub>接口和价格取自 DataXAPI 的目录 1c94505808e40aac、价格版本 190；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-instagram-api) 为准。</sub>
+<sub>接口和价格取自 DataXAPI 的目录 9194569bbaff070c、价格版本 191；以 [dataxapi.com/zh/apis](https://dataxapi.com/zh/apis/?ref=gh-instagram-api) 为准。</sub>

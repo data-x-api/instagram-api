@@ -4,7 +4,7 @@ English | [简体中文](README.zh-CN.md)
 
 The Instagram API from DataXAPI reads public Instagram profiles, their posts, reels and followers, the comments under a post, and posts by hashtag or location as JSON. There are 21 endpoints from $0.0011 a call, and you need no Instagram account or Meta app. Errors are not charged.
 
-[Get a key](https://dataxapi.com/signin/?button=gh-instagram-api) ($0.10 of free trial credit, up to 90 calls here, no card) · [All endpoints](https://dataxapi.com/apis/?ref=gh-instagram-api) · [Prices](https://dataxapi.com/pricing/?ref=gh-instagram-api) · [Use it from an AI (MCP)](#use-it-in-claude-cursor-or-chatgpt-mcp)
+[Get a key](https://dataxapi.com/signin/?button=gh-instagram-api) ($0.10 of free trial credit, up to 90 calls here, no card) · [All endpoints](https://dataxapi.com/apis/?ref=gh-instagram-api) · [Prices](https://dataxapi.com/pricing/?ref=gh-instagram-api) · [Connect your AI in one command](#let-your-ai-use-it-one-command)
 
 ## What you can do
 
@@ -16,6 +16,20 @@ The Instagram API from DataXAPI reads public Instagram profiles, their posts, re
 | Search reels by keyword | [`instagram.reels.search`](https://dataxapi.com/apis/instagram/reels/search/?ref=gh-instagram-api) | $0.002 a call |  |
 | Posts of a hashtag | [`instagram.hashtags.posts.list`](https://dataxapi.com/apis/instagram/hashtags/posts/list/?ref=gh-instagram-api) | $0.002 a call |  |
 | What is said in a reel | [`instagram.posts.transcript.get`](https://dataxapi.com/apis/instagram/posts/transcript/get/?ref=gh-instagram-api) | $0.002 a call |  |
+
+## Let your AI use it: one command
+
+Works for Claude Code, Codex, Cursor and WorkBuddy. [Sign up](https://dataxapi.com/signin/?button=gh-instagram-api) (free trial, no card), install Node.js 20 or later, open the client once and quit it, then run:
+
+```bash
+npx -y dataxapi@latest connect
+```
+
+Check the code in your browser and approve. There is no key to copy. It backs up your config and adds only the DataXAPI entry; add `--undo` to remove it. Open the client again and ask:
+
+> List the last 24 posts of @nasa on Instagram with likes and comments, most liked first.
+
+Looking up endpoints and prices is free, so you can have it quote first. For other clients, see [manual setup](#use-it-in-claude-cursor-or-chatgpt-mcp).
 
 ## No code: export free on the site
 
@@ -102,7 +116,7 @@ Every endpoint answers in one shape: a list in `data.items` or one object in `da
 
 ## Use it in Claude, Cursor or ChatGPT (MCP)
 
-Claude Code:
+The one-command way is [above](#let-your-ai-use-it-one-command). To set it up by hand, get a key first. Claude Code:
 
 ```bash
 claude mcp add --transport http --scope user dataxapi https://api.dataxapi.com/mcp --header "Authorization: Bearer $DATAXAPI_API_KEY"
@@ -180,4 +194,4 @@ Where an answer has a `page.next_cursor`, send it back as `cursor` with the same
 
 MIT
 
-<sub>Endpoints and prices from the DataXAPI catalog 1c94505808e40aac, price book 190; [dataxapi.com/apis](https://dataxapi.com/apis/?ref=gh-instagram-api) has the current ones.</sub>
+<sub>Endpoints and prices from the DataXAPI catalog 9194569bbaff070c, price book 191; [dataxapi.com/apis](https://dataxapi.com/apis/?ref=gh-instagram-api) has the current ones.</sub>
